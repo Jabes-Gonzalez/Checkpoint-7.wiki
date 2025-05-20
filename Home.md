@@ -1,4 +1,4 @@
-# En la siguiente documentacion trataremos los siguientes temas:
+# En la siguiente documentación trataremos los siguientes temas:
 
 1. ¿Qué diferencia a Javascript de cualquier otro lenguaje de programación?
 
